@@ -1,0 +1,1269 @@
+
+body{
+   
+    
+    background-color:#e2dfdf;
+    min-width: 335px;
+    scroll-behavior: smooth;
+    
+
+
+}
+
+
+
+
+#Chekeo { 
+     
+    position: relative;
+    background-color:white;
+    text-align: center;
+    border: 1px red outset;
+    border-radius: 10px;
+    border-width: 0.1rem;
+    height: 225px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0 , 0.2);  
+    margin: 1px;
+    margin-top:  1px;
+    margin-left: 0%;
+    top: 0%;
+    z-index: 10;
+    
+   
+  
+    
+
+
+     }
+
+#Chekeo h1{  
+
+        color: rgb(19, 18, 18);
+        font-weight: bold;
+        font-size: 45px;
+        margin-bottom: 0%;
+        font-family:Georgia, 'Times New Roman', Times, serif;
+   }
+
+
+   #Chekeo h1 a{  
+
+    color: black;
+    font-weight: bold;
+    font-size: 45px;
+    margin-bottom: 0%;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    text-decoration: none;
+    transition: 0.3s ease;
+       }
+
+
+       #Chekeo h1 a:hover{
+           color: silver;   
+           
+
+
+       }
+
+   #Verdad { 
+     margin: -7px;
+     font-style: italic ;
+     font-weight: bold;
+     height: 2px;
+     color: gray;
+     padding-top: 1px;
+     }
+
+
+#Timebox { 
+        padding-left: 6%;
+        justify-content: left;
+        display:flex;
+        bottom: 20px;
+        margin-top: 25px;
+        margin-left: 2px;
+        font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+        
+}
+
+#time { 
+
+    font-size: 1.2rem;
+    font-weight: 200;
+    margin-top: -45px;
+    color: gray;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+#Fecha { 
+   
+    font-size: 1.3rem;
+    font-weight: 200;
+    padding-inline: 10px;
+    margin-top: -45px;
+    font-weight: bold;
+    color: black;
+    font-family: sans-serif;
+    
+}
+
+
+
+
+
+
+
+
+
+#RedesFace {
+
+    width: 45px;
+    height: 60px;
+    position: absolute;
+    left: 55px;
+
+}
+
+
+
+ #RedesFace img{ 
+
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    left: 35px;
+    top:  30px;
+
+}
+
+#RedesSociales1 {
+
+    width: 50%;
+    height: 50%;
+    position: absolute;
+    left: 1%;
+
+}
+
+#RedesSociales1 img{
+
+    width: 30px;
+    height: 20%;
+    position: absolute;
+    left: 228px;
+    top: 29%;
+    
+}
+
+
+#Utube { 
+     
+    width: 90px;
+    height: 70%;
+    position: absolute;
+    left: 8%;
+    top: 20%;
+}
+
+#Utube img{ 
+     
+    width: 30px;
+    height: 28%;
+    position: absolute;
+    left: 65%;
+    top: 87px;
+
+}
+
+#TwitterIcon {
+
+    
+
+    width: 10px;
+    height: 45%;
+    position: absolute;
+    left: 122px;
+    top: 30%;
+
+}
+
+#TwitterIcon img{
+
+    width: 50px;
+    height: 28%;
+    position: absolute;
+    left: 190px;
+    top: 70px;
+  
+}
+
+
+.ClimaWigget {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    left: 45%;
+    bottom: 5px;
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    background-image:url(Arbol.dia.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    box-shadow: 0, 4px 8px rgba(0, 0, 0 , 0,2);
+    text-align:center;
+    animation: bg-change 10s infinite ease-in-out;
+    overflow: hidden;
+
+    
+
+}
+
+.ClimaWigget::before{
+
+    content:"";
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+
+
+}
+
+.Elclima {
+
+    position: absolute;
+    z-index: 10;
+
+}
+
+.Temperatura {
+
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+
+}
+
+.Direccion {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+
+}
+
+.Direccion span{
+
+    position: absolute;
+    font-size: 12px;
+    font-weight:bold;
+    color: #f5f5f5;
+}
+
+.Direccion .Norte{
+
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+
+}
+
+.Direccion .Sur{
+
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+
+}
+
+.Direccion .Este{
+
+    right:10px;
+    top: 50%;
+    transform: translateY(-50%);
+
+}
+
+.Direccion .Oeste{
+
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+
+}
+
+#Banreservas {
+    width: 20%;
+    height: 70%;
+    float: right;
+    right: 70%;
+    padding-right: 10%;
+
+}
+
+ #Banreservas a img{
+
+    transition: .3s ease; 
+    height: 90%; 
+
+}
+
+#Banreservas a img:hover {
+
+    transform: translateY(-20px);
+
+
+
+}
+
+
+
+
+ #ARS2 { 
+
+    width: 50%;
+    height: 20%;
+    float: left;
+    padding-left: 35%;
+    border-image: auto;
+    
+ }
+
+
+
+
+@keyframes bg-change{
+
+    25% {
+
+        background-image: url(Diaclima.jpg);
+
+}
+
+    50% {
+
+    background-image: url(tarde.jpg);
+
+}
+
+     75%  {
+background-image: url(Manana.jpg);
+}
+
+    100%  {
+background-image: url(Noche.jpg);
+}
+
+
+
+}
+
+
+
+
+
+
+
+
+#Infinit { 
+    position: relative; 
+    
+     right: 0;
+     margin-left: 0;
+     margin-top:3px;
+     border-bottom-color: #1c2c20;
+     font-family: 'Times New Roman', Times, serif;
+     box-shadow: 0px 4px  8px -4px rgba(0, 0, 0, 0.3);
+     overflow: hidden;
+     user-select: none;
+    
+    
+    
+  }
+ 
+
+  #Infinit::after{
+
+    position:absolute; 
+    top:  10px; 
+    left: 0px;
+    content: ' ';
+    background: #1F1C2C;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, #928DAB, #1F1C2C);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, #928DAB, #1F1C2C); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+    ;
+    width: 100%;
+    height: 5px;
+    filter:blur(30px);
+    z-index:-1;
+
+}
+
+
+#Infinit h1{  
+
+    
+    margin-top: 15px;
+    background: #3e866b;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    z-index: 1;
+    align-items: center;
+    
+
+    flex-shrink: 0;
+    padding: 0 25px;
+    color: black;
+    font-weight: 350;
+   font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+   
+} 
+
+#Infinit ul { 
+
+    display: flex;
+    list-style: none;
+    
+    margin-top: -52px;
+    width: max-content;
+    margin-left: 20px;
+    animation: scroll 18s linear infinite ;
+    
+}
+
+
+
+
+
+
+#Infinit ul li{   
+    position: relative;
+    display: flex;
+    
+    
+    white-space: nowrap;
+    padding: 10px 24px;
+    color:white;
+    font-family: Arial, Helvetica, sans-serif;
+  
+    
+
+}
+
+#Infinit ul li:nth-child(4){   
+    position: relative;
+    display: flex;
+    
+   
+    white-space: nowrap;
+    padding: 10px 24px;
+    color:white;
+    font-family: Arial, Helvetica, sans-serif;
+    
+
+}
+
+#Infinit ul li a:hover{
+
+    color:black;
+    transition: all ease-in-out;
+
+
+
+
+}
+
+#Infinit ul li a{
+
+    cursor: pointer;
+    color: #fff;
+    text-decoration: none;
+}
+
+ 
+#Infinit ul li ::after{ 
+
+    content:"";
+    width: 0px;
+    height: 100%;
+    background: #b8b8b8;
+    position: fixed;
+    top: 0;
+    right: 0;
+
+
+}
+
+
+
+@keyframes scroll {
+
+    from {  
+        transform: translateX( 17px ) ;
+   }
+
+    to{  
+
+        transform: translateX(-50%); }
+}
+
+
+
+
+
+
+
+
+
+.Menu {  
+    position: relative;
+    font-family: Arial, Helvetica, sans-serif;
+    background: gray;
+    list-style: none;
+    top: -30px;
+    height: 50px;
+    margin-top: 0;
+    width: 100%;
+    max-width: 2000px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0 , 0.2);
+    
+
+   
+}
+
+.Menu ul{
+
+    top: 20%;;
+
+
+}
+
+.Menu li a{
+
+    display: block;
+    text-decoration: none;
+    padding: 15px;
+    color:white;
+
+
+
+}
+
+.Menu li{
+    display: inline-block;
+    text-align: center;
+   
+   
+
+}
+
+.Menu li a:hover{
+
+    color: #df2020;
+
+}
+
+
+.Menu input{
+
+    border-radius: 25px 25px 25px 25px;
+    
+     right: 40px;
+     margin-left: 100px;
+     height: 38px;
+     padding-left: 20px;
+     left: 80px;
+     
+     border-style:double;
+     border-color: #3e866b;
+     
+     backdrop-filter: blur (4px) saturate(180%);
+     box-shadow: 0px 2px 5px rgba(0, 0, 0 , 0.2);
+     letter-spacing: 1px;
+     justify-content: space-between;
+    
+    
+    
+     
+     
+    }
+
+     #search:hover {
+
+        
+        cursor: pointer;
+        background:rgb(177, 172, 172);
+        
+        
+        border-color: #3e866b;
+        transform: translateX(70px);
+        
+        transition: 2s ease-out;
+        
+        outline: none;
+        
+
+
+    }
+
+    
+   
+
+    
+    
+
+
+
+
+
+
+
+
+ #MejorComd {  
+    background-color: white;
+    width: 65%;
+    height: 50%;
+    border-radius: 0 10px 10px 0;
+    padding-bottom: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0 , 0.2);
+        }
+
+
+
+  #MejorComd video{
+   height: 200px;
+    width:  300px;
+    margin-left: 30px;
+    
+    }
+
+
+
+#MejorComd h1{
+
+    padding: 0.50rem;
+    margin: 1rem;
+    font-family: Helvetica, Arial, Verdana, Bebas Neue ;
+    }
+    
+    
+    
+    
+#MejorComd p{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    margin-left: 30px;
+}
+
+
+#MejorComd p a{
+    transition: 0.3s ease;
+    text-decoration: none;
+    color: rgb(62, 48, 102);
+}
+
+
+
+#MejorComd p a:hover{
+
+    color: cornflowerblue;
+
+
+}
+
+
+
+
+
+#Canelo {  
+    background-color: white;
+    width: 65%;
+    height: 50%;
+    border-radius: 0 10px 10px 0;
+    padding-bottom: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+        }
+
+
+
+   #Canelo img{
+   height: 200px;
+    width:  300px;
+    box-shadow: 10px 10px 20px gray;
+    margin-left: 30px;
+    }
+
+
+
+    #Canelo h1{
+
+    padding: 0.50rem;
+    margin: 1rem;
+    font-family: Helvetica, Arial, Verdana, Bebas Neue ;
+
+    }
+    
+    
+    
+    
+    #Canelo p{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    margin-left: 30px;
+}
+
+
+#Canelo p a{
+    transition: 0.3s ease;
+    text-decoration: none;
+    color: rgb(62, 48, 102);
+}
+
+
+
+#Canelo p a:hover{
+
+    color: cornflowerblue;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+#JCE {
+
+    background-color: white;
+    width: 65%;
+    height: 50%;
+    border-radius: 0 10px 10px 0;
+    padding-bottom: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0 , 0.2);
+
+}
+
+
+
+#JCE img{
+
+    height: 200px;
+    width:  300px;
+    box-shadow: 10px 10px 5px gray;
+   
+}
+
+#JCE h1{
+
+    padding: 0.50rem;
+    margin: 1rem;
+    font-family: Helvetica, Arial, Verdana, Bebas Neue ;
+    }
+
+#JCE p{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    margin-left: 30px;
+}
+
+
+#JCE h1:hover{ 
+    
+    color: #df2020;
+    cursor: pointer;
+    
+}
+
+#JCE p a{
+    transition: 0.3s ease;
+    text-decoration: none;
+    color: rgb(61, 7, 209);
+}
+
+
+
+#JCE p a:hover{
+
+    color: cornflowerblue;
+
+
+}
+
+#JCE img{
+
+    transition: .6s ease;  
+    margin-left: 30px;
+}
+
+#JCE img:hover{
+       transform: scale(1.1)
+}
+
+
+
+
+
+.niño{
+
+    background-color: white;
+    width: 65%;
+    height: 50%;
+    border-radius: 0 10px 10px 0;
+    padding-bottom: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0 , 0.2);
+
+    
+}
+
+ .niño h1{
+    padding: 0.50rem;
+    margin: 1rem;
+    font-family: Helvetica, Arial, Verdana, Bebas Neue ;
+    
+    }
+
+ .niño p{ 
+
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    margin-left: 30px;
+}
+
+ .niño h1:hover{ 
+    color: #df2020;
+
+
+       }
+
+
+
+.niño:hover {
+
+    
+    box-shadow: 0 0.1rem 0.4rem black rbga(0,0 0, 0.3);
+    cursor: pointer;
+
+
+}
+
+.niño img{
+
+    height: 200px;
+    width:  300px;
+    box-shadow: 10px 10px 5px gray;
+    margin-left: 30px;
+   
+}
+
+#niño img{
+
+    transition: .6s ease; 
+    
+    
+}
+
+.niño img:hover{
+       transform: scale(0.5)
+       
+
+}
+
+
+
+#Afga {
+
+    background-color: white;
+    width: 65%;
+    height: 50%;
+    border-radius: 0 10px 10px 0;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0 , 0.2);
+    padding-bottom: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    
+    
+
+}
+
+
+
+#Afga img{
+
+    height: 200px;
+    width:  300px;
+    box-shadow: 10px 10px 20px gray;
+    margin-left: 30px;
+   
+}
+
+#Afga h1{
+    padding: 0.50rem;
+    margin: 1rem;
+    font-family: Helvetica, Arial, Verdana, Bebas Neue ;
+    margin-left: 30px;
+    
+    
+
+}
+
+#Afga p{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    margin-left: 30px;
+}
+
+
+#Afga h1:hover{ 
+    
+    color: #df2020;
+    cursor: pointer;
+    
+}
+
+#Afga p a{
+    transition: 0.3s ease;
+    text-decoration: none;
+    color: rgb(61, 7, 209);
+  
+
+
+}
+
+#Afga p a:hover{
+
+    color: cornflowerblue;
+
+
+}
+
+#Afga img{
+
+    transition: .6s ease;  
+}
+
+#Afga img:hover{
+       transform: scale(1.1)
+}
+
+
+
+
+
+.Atiros{
+
+    background-color: white;
+    width: 65%;
+    height: 50%;
+    border-radius: 0 15px 15px 0;
+    padding-bottom: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+}
+
+.Atiros img{ 
+
+    height: 200px;
+    width:  300px;
+
+    }
+
+    
+
+    .Atiros h1:hover{ 
+        color: #df2020;
+        cursor: pointer;
+        
+    }
+
+    .Atiros a{
+        transition: 0.3s ease;
+        text-decoration: none;
+        color: rgb(61, 7, 209);
+           }
+
+           
+        
+    .Atiros a:hover{
+            color: cornflowerblue;
+        
+          }   
+
+
+
+          .Atiros img{
+
+            transition: .3s ease;  
+            box-shadow: 10px 10px 5px gray;
+            margin-left: 30px;
+        }
+        
+        .Atiros img:hover{
+               transform: translateX(40%)
+        }
+
+    @media (max-width: 2531px){ 
+
+        body { flex-direction: column;
+
+
+        }
+   }
+
+   .Atiros h1{
+    padding: 0.50rem;
+    margin: 1rem;
+    font-family: Helvetica, Arial, Verdana, Bebas Neue ;
+    margin-left: 30px;
+    
+    }
+
+.Atiros p{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    margin-left: 30px;
+}
+
+ #Papa1 {  
+
+    background-color: white;
+    width: 65%;
+    height: 50%;
+    border-radius: 0 10px 10px 0;
+    padding-bottom: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+}
+
+#Papa1 img{
+    height: 200px;
+    width:  300px;
+    box-shadow: 10px 10px 20px gray;
+}
+
+#Papa1 h1:hover{ 
+    color: #df2020;
+    cursor: pointer;
+    }
+
+#Papa1 a{
+    transition: 0.3s ease;
+    text-decoration: none;
+    color: rgb(61, 7, 209);
+       }
+
+  #Papa1 a:hover{
+    color: cornflowerblue;
+
+  }    
+
+
+#Papa1 img{
+
+    transition: .6s ease;  
+    box-shadow: 10px 10px 5px gray;
+    margin-left: 30px;
+
+}
+
+#Papa1 img:hover{
+
+    transform: scale(1.1)
+
+
+
+}
+
+#Papa1 h1{
+    padding: 0.50rem;
+    margin: 1rem;
+    font-family: Helvetica, Arial, Verdana, Bebas Neue ;
+    
+}
+
+#Papa1 p{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    margin-left: 30px;
+}
+
+
+
+#Anuncio img {
+    
+    width: 30%;
+    height: 30%;
+    margin: center;
+    border: #df2020;
+    float: right;
+    top: 20px;
+}
+
+ #Anuncio  img {
+
+  transition: .3s ease; 
+
+  }
+
+  #Anuncio a img:hover{
+
+     transform: translateY(100px);
+
+   
+
+  }
+
+
+   
+
+   #OtraCola img{ 
+    width: 30%;
+    height: 30%;
+    margin: center;
+    float: right;
+    top: 20px;
+    
+
+}
+
+#OtraCola img{
+
+    transition: .5s ease;  
+
+}
+
+#OtraCola img:hover {
+
+    transform: translateY(-100px);
+
+}
+
+
+#Technol {
+
+    background-color: white;
+    width: 65%;
+    height: 50%;
+    border-radius: 0 15px 15px 0;
+    padding-bottom: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+}
+
+#Technol h1:hover{ 
+    color: #df2020;
+    cursor: pointer;
+    
+}
+
+#Technol a{
+    transition: 0.3s ease;
+    text-decoration: none;
+    color: rgb(61, 7, 209);
+       }
+#Technol a:hover{
+        color: cornflowerblue;
+    
+      }  
+#Technol img{ 
+
+    height: 200px;
+    width:  300px;
+    box-shadow: 10px 10px 20px gray;
+    margin-left: 30px;
+
+}
+#Technol img{
+
+    transition: .3s ease;  
+}
+#Technol img:hover{
+       transform: translateX(40%)
+}
+
+#Technol h1{
+    padding: 0.50rem;
+    margin: 1rem;
+    font-family: Helvetica, Arial, Verdana, Bebas Neue ;
+    
+    }
+
+#Technol p{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    margin-left: 30px;
+}
+
+
+
+   #SiembraARS {
+    width: 50%;
+    height: 30%;
+    margin: center;
+    top: 50px;
+
+}
+
+ 
+footer {  
+    
+   
+    text-align: center;
+    background-color: rgb(12, 10, 10);
+    top: 20px;
+    position: relative;
+    height: 70px;
+    filter: blur(2);
+    left: 0;
+
+    }
+
+footer h2{
+    
+   padding-top: 10px;
+   margin-top: 25%;
+   color:transparent;
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   background-image: url('Rioslogo.jpg');
+   background-size: cover;
+   background-position-y: center;
+   background-clip: text;
+
+-webkit-background-clip:text; 
+-webkit-text-fill-color:transparent ;
+
+}
+
+footer h4 {
+
+    color:aliceblue;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 5px;
+    bottom: -13px;
+    position: absolute;
+    left: 540px;
+    }
+
+
+
+
